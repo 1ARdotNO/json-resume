@@ -11,11 +11,11 @@
     "test": "node --test"
   },
   "engines": {
-    "node": ">=26.14.0"
+    "node": ">=26.15.0"
   },
   "dependencies": {
     "jsonresume-theme-stackoverflow": "3.3.0",
-    "puppeteer": "^26.0.0",
+    "puppeteer": "^26.1.0",
     "resumed": "7.1.0"
   }
 }
