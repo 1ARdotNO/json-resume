@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "jsonresume-theme-stackoverflow": "3.3.0",
-    "puppeteer": "^26.1.0",
+    "puppeteer": "^26.2.0",
     "resumed": "7.1.0"
   }
 }
