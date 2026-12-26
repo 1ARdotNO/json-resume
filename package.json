@@ -14,7 +14,7 @@
     "node": ">=26.15.1"
   },
   "dependencies": {
-    "jsonresume-theme-stackoverflow": "3.3.0",
+    "jsonresume-theme-stackoverflow": "3.3.1",
     "puppeteer": "^26.3.0",
     "resumed": "7.1.0"
   }
